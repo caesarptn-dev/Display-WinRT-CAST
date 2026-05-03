@@ -8,7 +8,7 @@ WHAT YOU GET
 ------------
   receiver.py     — runs on your x64 PC, captures the screen
                     and streams it over Wi-Fi as MJPEG
-  display-rt.html — open this in IE11 on your RT device to
+  index.html — open this in IE11 on your RT device to
                     view the stream
 
 -------------------------------------------------------
@@ -115,5 +115,5 @@ IE11 shows blank screen
   → IE11 does support MJPEG streams natively
   → Make sure you're using http:// not https://
   → Try refreshing after a few seconds
-
+RECOMMENDED TO OPEN WITH OTTER BROWSER
 =======================================================
